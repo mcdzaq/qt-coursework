@@ -1,0 +1,40 @@
+# Build artifacts
+build/
+out/
+.cache/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+cmake_install.cmake
+Makefile
+
+# IDE
+.vscode/
+.idea/
+*.user
+
+# Env / secrets
+.env
+.env.*
+*.pem
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Agent / AI internals
+prompt.md
+.claude/
+.cursor/
+.aider*
+CLAUDE.md
+memory/
+docs/superpowers/
+.specstory/
